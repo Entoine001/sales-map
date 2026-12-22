@@ -1,0 +1,162 @@
+company,year,code,place,sales_musd,calculated,company_total_musd,source
+amazon,2000,INTL,International,381.075,no,2761.983,https://www.sec.gov/Archives/edgar/data/0001018724/000095014903000355/v87419ore10vk.htm
+amazon,2000,NA,North America,2380.908,yes,2761.983,https://www.sec.gov/Archives/edgar/data/0001018724/000095014903000355/v87419ore10vk.htm
+amazon,2001,NA,North America,2460.336,no,3122.433,https://www.sec.gov/Archives/edgar/data/0001018724/000119312504029488/d10k.htm
+amazon,2001,INTL,International,662.097,no,3122.433,https://www.sec.gov/Archives/edgar/data/0001018724/000119312504029488/d10k.htm
+amazon,2002,NA,North America,2761.457,no,3932.936,https://www.sec.gov/Archives/edgar/data/0001018724/000119312504029488/d10k.htm
+amazon,2002,INTL,International,1171.479,no,3932.936,https://www.sec.gov/Archives/edgar/data/0001018724/000119312504029488/d10k.htm
+amazon,2003,NA,North America,3258.413,no,5263.699,http://media.corporate-ir.net/media_files/irol/97/97664/news/q4-2003/Q3-04release.pdf
+amazon,2003,INTL,International,2005.286,no,5263.699,http://media.corporate-ir.net/media_files/irol/97/97664/news/q4-2003/Q3-04release.pdf
+amazon,2004,NA,North America,3847,no,6921,https://www.sec.gov/Archives/edgar/data/0001018724/000119312507034081/d10k.htm
+amazon,2004,INTL,International,3074,no,6921,https://www.sec.gov/Archives/edgar/data/0001018724/000119312507034081/d10k.htm
+amazon,2005,NA,North America,4711,no,8490,https://www.sec.gov/Archives/edgar/data/0001018724/000119312507034081/d10k.htm
+amazon,2005,INTL,International,3779,no,8490,https://www.sec.gov/Archives/edgar/data/0001018724/000119312507034081/d10k.htm
+amazon,2006,NA,North America,5869,no,10711,https://www.sec.gov/Archives/edgar/data/0001018724/000119312507034081/d10k.htm
+amazon,2006,INTL,International,4842,no,10711,https://www.sec.gov/Archives/edgar/data/0001018724/000119312507034081/d10k.htm
+amazon,2007,NA,North America,8095,no,14835,https://www.sec.gov/Archives/edgar/data/0001018724/000119312509014406/d10k.htm
+amazon,2007,INTL,International,6740,no,14835,https://www.sec.gov/Archives/edgar/data/0001018724/000119312509014406/d10k.htm
+amazon,2008,NA,North America,10228,no,19166,https://www.sec.gov/Archives/edgar/data/0001018724/000119312509014406/d10k.htm
+amazon,2008,INTL,International,8938,no,19166,https://www.sec.gov/Archives/edgar/data/0001018724/000119312509014406/d10k.htm
+amazon,2009,NA,North America,12828,no,24509,https://www.sec.gov/Archives/edgar/data/0001018724/000119312512032846/d269317d10k.htm
+amazon,2009,INTL,International,11681,no,24509,https://www.sec.gov/Archives/edgar/data/0001018724/000119312512032846/d269317d10k.htm
+amazon,2010,NA,North America,18707,no,34204,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2010,DE,Germany,5296,no,34204,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2010,JP,Japan,5025,no,34204,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2010,GB,United Kingdom,3929,no,34204,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2010,RINT,Rest of International,1247,yes,34204,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2011,NA,North America,26705,no,48077,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2011,DE,Germany,7230,no,48077,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2011,JP,Japan,6576,no,48077,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2011,GB,United Kingdom,5348,no,48077,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2011,RINT,Rest of International,2218,yes,48077,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2012,NA,North America,34813,no,61093,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2012,DE,Germany,8732,no,61093,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2012,JP,Japan,7800,no,61093,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2012,GB,United Kingdom,6478,no,61093,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2012,RINT,Rest of International,3270,yes,61093,https://www.sec.gov/Archives/edgar/data/0001018724/000119312513028520/d445434d10k.htm
+amazon,2013,US,United States,43959,no,74452,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2013,DE,Germany,10535,no,74452,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2013,JP,Japan,7639,no,74452,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2013,GB,United Kingdom,7291,no,74452,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2013,ROW,Rest of world,5028,yes,74452,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2014,US,United States,54717,no,88988,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2014,DE,Germany,11919,no,88988,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2014,JP,Japan,7912,no,88988,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2014,GB,United Kingdom,8341,no,88988,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2014,ROW,Rest of world,6099,yes,88988,https://www.sec.gov/Archives/edgar/data/0001018724/000101872416000172/amzn-20151231x10k.htm
+amazon,2015,US,United States,70537,no,107006,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2015,DE,Germany,11816,no,107006,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2015,GB,United Kingdom,9033,no,107006,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2015,JP,Japan,8264,no,107006,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2015,ROW,Rest of world,7356,no,107006,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2016,US,United States,90349,no,135987,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2016,DE,Germany,14148,no,135987,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2016,GB,United Kingdom,9547,no,135987,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2016,JP,Japan,10797,no,135987,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2016,ROW,Rest of world,11146,no,135987,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2017,US,United States,120486,no,177866,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2017,DE,Germany,16951,no,177866,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2017,GB,United Kingdom,11372,no,177866,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2017,JP,Japan,11907,no,177866,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2017,ROW,Rest of world,17150,no,177866,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2018,US,United States,160146,no,232887,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2018,DE,Germany,19881,no,232887,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2018,GB,United Kingdom,14524,no,232887,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2018,JP,Japan,13829,no,232887,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2018,ROW,Rest of world,24507,no,232887,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2019,US,United States,193636,no,280522,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2019,DE,Germany,22232,no,280522,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2019,GB,United Kingdom,17527,no,280522,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2019,JP,Japan,16002,no,280522,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2019,ROW,Rest of world,31125,no,280522,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2020,US,United States,263520,no,386064,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2020,DE,Germany,29565,no,386064,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2020,GB,United Kingdom,26483,no,386064,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2020,JP,Japan,20461,no,386064,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2020,ROW,Rest of world,46035,no,386064,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2021,US,United States,314006,no,469822,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2021,DE,Germany,37326,no,469822,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2021,GB,United Kingdom,31914,no,469822,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2021,JP,Japan,23071,no,469822,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2021,ROW,Rest of world,63505,no,469822,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2022,US,United States,356113,no,513983,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2022,DE,Germany,33598,no,513983,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2022,GB,United Kingdom,30074,no,513983,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2022,JP,Japan,24396,no,513983,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2022,ROW,Rest of world,69802,no,513983,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2023,US,United States,395637,no,574785,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2023,DE,Germany,37588,no,574785,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2023,GB,United Kingdom,33591,no,574785,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2023,JP,Japan,26002,no,574785,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2023,ROW,Rest of world,81967,no,574785,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2024,US,United States,438015,no,637959,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2024,DE,Germany,40856,no,637959,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2024,GB,United Kingdom,37855,no,637959,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2024,JP,Japan,27401,no,637959,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2024,ROW,Rest of world,93832,no,637959,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2025,US,United States,489657,no,716924,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2025,DE,Germany,45900,no,716924,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2025,GB,United Kingdom,43212,no,716924,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2025,JP,Japan,30688,no,716924,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+amazon,2025,ROW,Rest of world,107467,no,716924,https://stockdividendscreener.com/technology/internet-retail/amazon-com/amazon-net-sales-by-country/
+tesla,2008,ALL,Not split by place,14.742,no,14.742,https://www.sec.gov/Archives/edgar/data/1318605/000119312510149105/d424b4.htm
+tesla,2009,NA,North America,90.833,no,111.943,https://www.sec.gov/Archives/edgar/data/1318605/000119312512137560/R77.htm
+tesla,2009,EU,Europe,21.11,no,111.943,https://www.sec.gov/Archives/edgar/data/1318605/000119312512137560/R77.htm
+tesla,2010,NA,North America,41.866,no,116.744,https://www.sec.gov/Archives/edgar/data/1318605/000119312512137560/R77.htm
+tesla,2010,EU,Europe,70.542,no,116.744,https://www.sec.gov/Archives/edgar/data/1318605/000119312512137560/R77.htm
+tesla,2010,ASIA,Asia,4.336,no,116.744,https://www.sec.gov/Archives/edgar/data/1318605/000119312512137560/R77.htm
+tesla,2011,NA,North America,109.233,no,204.242,https://www.sec.gov/Archives/edgar/data/1318605/000119312512137560/R77.htm
+tesla,2011,EU,Europe,84.397,no,204.242,https://www.sec.gov/Archives/edgar/data/1318605/000119312512137560/R77.htm
+tesla,2011,ASIA,Asia,10.612,no,204.242,https://www.sec.gov/Archives/edgar/data/1318605/000119312512137560/R77.htm
+tesla,2012,NA,North America,355.325,no,413.256,https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html
+tesla,2012,EU,Europe,50.318,no,413.256,https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html
+tesla,2012,ASIA,Asia,7.613,no,413.256,https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k.html
+tesla,2013,US,United States,1479.166,no,2013.496,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2013,NO,Norway,217.07,no,2013.496,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2013,OTH,Other international,317.26,no,2013.496,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2014,US,United States,1471.643,no,3198.356,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2014,CN,China,477.082,no,3198.356,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2014,NO,Norway,412.198,no,3198.356,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2014,OTH,Other international,837.433,no,3198.356,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2015,US,United States,1957.397,no,4046.025,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2015,CN,China,318.513,no,4046.025,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2015,NO,Norway,356.419,no,4046.025,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2015,OTH,Other international,1413.696,no,4046.025,https://www.sec.gov/Archives/edgar/data/0001318605/000156459016013195/Financial_Report.xlsx
+tesla,2016,US,United States,4200.706,no,7000.132,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2016,CN,China,1065.255,no,7000.132,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2016,NL,Netherlands,305.184,no,7000.132,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2016,NO,Norway,335.572,no,7000.132,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2016,OTH,Other international,1093.415,yes,7000.132,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2017,US,United States,6221.439,no,11758.751,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2017,CN,China,2027.062,no,11758.751,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2017,NL,Netherlands,330.343,no,11758.751,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2017,NO,Norway,823.081,no,11758.751,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2017,OTH,Other international,2356.826,yes,11758.751,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2018,US,United States,14871.507,no,21461,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2018,CN,China,1757.147,no,21461,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2018,NL,Netherlands,965.596,no,21461,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2018,NO,Norway,812.73,no,21461,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2018,OTH,Other international,3054.02,yes,21461,https://www.sec.gov/Archives/edgar/data/1318605/000156459019003165/Financial_Report.xlsx
+tesla,2019,US,United States,12653,no,24578,https://stockdividendscreener.com/auto-manufacturers/tesla/revenue-by-country/
+tesla,2019,CN,China,2979,no,24578,https://stockdividendscreener.com/auto-manufacturers/tesla/revenue-by-country/
+tesla,2019,NL,Netherlands,1590,no,24578,https://stockdividendscreener.com/auto-manufacturers/tesla/revenue-by-country/
+tesla,2019,NO,Norway,1201,no,24578,https://stockdividendscreener.com/auto-manufacturers/tesla/revenue-by-country/
+tesla,2019,OTH,Other international,6155,no,24578,https://stockdividendscreener.com/auto-manufacturers/tesla/revenue-by-country/
+tesla,2020,US,United States,15207,no,31536,https://stockdividendscreener.com/auto-manufacturers/tesla/revenue-by-country/
+tesla,2020,CN,China,6662,no,31536,https://stockdividendscreener.com/auto-manufacturers/tesla/revenue-by-country/
+tesla,2020,OTH,Other international,9667,no,31536,https://stockdividendscreener.com/auto-manufacturers/tesla/revenue-by-country/
+tesla,2021,US,United States,23973,no,53823,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2021,CN,China,13844,no,53823,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2021,OTH,Other international,16006,no,53823,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2022,US,United States,40553,no,81462,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2022,CN,China,18145,no,81462,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2022,OTH,Other international,22764,no,81462,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2023,US,United States,45235,no,96773,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2023,CN,China,21745,no,96773,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2023,OTH,Other international,29793,no,96773,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/Financial_Report.xlsx
+tesla,2024,US,United States,47725,no,97690,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+tesla,2024,CN,China,20944,no,97690,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+tesla,2024,OTH,Other international,29021,no,97690,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+tesla,2025,US,United States,47627,no,94827,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+tesla,2025,CN,China,20962,no,94827,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+tesla,2025,OTH,Other international,26238,no,94827,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
